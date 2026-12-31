@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richfield Connect | Feed</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">Richfield<span class="logo-highlight">Connect</span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="Richfield.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="feed.html" class="active">Feed</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="feed-container">
+        <!-- Create Post Section (layout only) -->
+        <div class="create-post-card">
+            <div class="create-post-header">
+                <div class="post-avatar-placeholder"></div>
+                <div class="create-post-input">Share a thought, resource, or event...</div>
+            </div>
+            <div class="create-post-actions">
+                <span class="post-action-icon">📝 Article</span>
+                <span class="post-action-icon">🔗 Link</span>
+                <span class="post-action-icon">📅 Event</span>
+            </div>
+        </div>
+
+        <!-- Feed Posts using card-based styling -->
+        <div class="feed-posts">
+            <h2 class="feed-title">Student Activity Feed</h2>
+
+            <!-- Post 1 -->
+            <div class="post-card">
+                <div class="post-header">
+                    <div class="user-avatar"></div>
+                    <div class="user-info">
+                        <span class="username">Kaylen Govender</span>
+                        <span class="post-date">May 17, 2026</span>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Just finished the Data Structures group study session! We created a collaborative revision guide for upcoming exams. Anyone interested in joining tomorrow's session at the library, feel free to DM me. #StudyGroup #RichfieldCS</p>
+                    <div class="post-img-placeholder"> <img src="Study Session.jpg" alt=""></div>
+                </div>
+                <div class="post-stats">
+                    <span class="stat">❤️ 24 Likes</span>
+                    <span class="stat">💬 7 Comments</span>
+                </div>
+            </div>
+
+            <!-- Post 2 -->
+            <div class="post-card">
+                <div class="post-header">
+                    <div class="user-avatar"></div>
+                    <div class="user-info">
+                        <span class="username">Dr. Mkhize (Lecturer)</span>
+                        <span class="post-date">May 15, 2026</span>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Important: The research symposium submissions are extended until April 10th. I encourage all final-year students to participate. It's a fantastic opportunity to showcase your projects and network with industry professionals. See the events section for details.</p>
+                    <div class="post-img-placeholder"> <img src="Symposium Fyler.png" alt=""></div>
+                </div>
+                <div class="post-stats">
+                    <span class="stat">❤️ 56 Likes</span>
+                    <span class="stat">💬 12 Comments</span>
+                </div>
+            </div>
+
+            <!-- Post 3 -->
+            <div class="post-card">
+                <div class="post-header">
+                    <div class="user-avatar"></div>
+                    <div class="user-info">
+                        <span class="username">Aaliyah Botha</span>
+                        <span class="post-date">May 13, 2026</span>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Does anyone have recommendations for UI/UX design resources? Working on my capstone project and would love to refine the interface. Also, offering tutoring in Web Development basics (HTML/CSS) for first-years — free of charge! Let's help each other grow.</p>
+                    <div class="post-img-placeholder"> <img src="ui-design-examples-1.png" alt=""></div>
+                </div>
+                <div class="post-stats">
+                    <span class="stat">❤️ 38 Likes</span>
+                    <span class="stat">💬 15 Comments</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Richfield Connect</h4>
+                <p>Empowering academic excellence through meaningful engagement.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="Richfield.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="feed.html">Feed</a></li>
+                    <li><a href="signup.html">Sign Up</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-placeholders">
+                    <span>LinkedIn</span>
+                    <span>Twitter</span>
+                    <span>Instagram</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Richfield Connect | All rights reserved | Higher Education Engagement Platform</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

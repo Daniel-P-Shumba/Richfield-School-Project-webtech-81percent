@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richfield Connect | Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">Richfield<span class="logo-highlight">Connect</span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="Richfield.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="feed.html">Feed</a></li>
+                <li><a href="signup.html" class="active">Sign Up</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="signup-main">
+        <div class="signup-card">
+            <h2>Create Your Account</h2>
+            <p class="signup-welcome-message" id="welcomeMessage"></p>
+            <form id="signupForm" action="#" method="post">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Name *</label>
+                        <input type="text" name="name" placeholder="e.g., Thabo" required minlength="2">
+                    </div>
+                    <div class="form-group">
+                        <label>Surname *</label>
+                        <input type="text" name="surname" placeholder="e.g., Nkosi" required minlength="2">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Student Number *</label>
+                    <input type="text" name="studentNumber" id="studentNumber" placeholder="6+ digits only" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Campus *</label>
+                    <select name="campus" required>
+                        <option value="">Select Campus</option>
+                        <option>Bryanston</option>
+                        <option>Pretoria</option>
+                        <option>Newtown</option>
+                        <option>Umhlanga</option>
+                        <option>Cape Town</option>
+                        <option>Centurion</option>
+                        <option>Musgrave</option>
+                        <option>Polokwane</option>
+                        <option>Online Learning</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address *</label>
+                    <input type="email" name="email" id="email" placeholder="student@richfield.ac.za" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Password *</label>
+                    <input type="password" name="password" id="password" required minlength="6">
+                </div>
+
+                <div class="form-group">
+                    <label>Confirm Password *</label>
+                    <input type="password" name="confirmPassword" id="confirmPassword" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Interests (select all that apply)</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="interests" value="Programming"> Programming</label>
+                        <label><input type="checkbox" name="interests" value="Data Science"> Data Science</label>
+                        <label><input type="checkbox" name="interests" value="Business"> Business</label>
+                        <label><input type="checkbox" name="interests" value="Design"> Design</label>
+                        <label><input type="checkbox" name="interests" value="Networking"> Networking</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Short Bio</label>
+                    <textarea name="bio" rows="3" placeholder="Tell us about your academic focus and goals..."></textarea>
+                </div>
+
+                <div class="form-group terms">
+                    <label><input type="checkbox" id="termsCheckbox" required> I agree to the <a href="#">Terms and Conditions</a> *</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Register Now</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Richfield Connect</h4>
+                <p>Empowering academic excellence through meaningful engagement.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="Richfield.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="feed.html">Feed</a></li>
+                    <li><a href="signup.html">Sign Up</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-placeholders">
+                    <span>LinkedIn</span>
+                    <span>Twitter</span>
+                    <span>Instagram</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Richfield Connect | All rights reserved | Higher Education Engagement Platform</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
